@@ -8,7 +8,7 @@ I'm an electronics engineer and embedded systems developer. For more than 20 yea
 - 🧰 **[libNIMA](https://nimaltd.com/libnima/)**: a library into any project, from a window or a command
 - 📡 **[bleNIMA](https://nimaltd.com/blenima/)**: a Bluetooth LE tester for embedded developers
 - 🔌 **[netNIMA](https://nimaltd.com/netnima/)**: a network tester for embedded developers
-- 📚 **[Libraries](https://nimaltd.com/libraries/)**: lightweight, non-blocking C libraries for STM32. `libnima nimaltd/nimaltd` lists them, and installs the ones you pick
+- 📚 **[Libraries](https://nimaltd.com/libraries/)**: lightweight, non-blocking C libraries for STM32. `libnima nimaltd/nimaltd` shows [the list](https://github.com/nimaltd/nimaltd/blob/main/libnima.yml) and installs the ones you pick
 
 If one of them saves you time, a ⭐ on its repo or a [coffee on Ko-fi](https://ko-fi.com/nimaltd) keeps me going.
 
