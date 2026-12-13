@@ -2,13 +2,13 @@
 
 I'm an electronics engineer and embedded systems developer. For more than 20 years I've been writing C for STM32 microcontrollers, and most of that time has gone into one goal: making tools and libraries that are actually easy to use. All of them are free and open source.
 
-### 🌐 Everything is on [nimaltd.github.io](https://nimaltd.github.io/)
+### 🌐 Everything is on [nimaltd.com](https://nimaltd.com/)
 
-- 📟 **[terNIMA](https://nimaltd.github.io/ternima/)**: a terminal for embedded developers
-- 🧰 **[libNIMA](https://nimaltd.github.io/libnima/)**: a library into any project, from a window or a command
-- 📡 **[bleNIMA](https://nimaltd.github.io/blenima/)**: a Bluetooth LE tester for embedded developers
-- 🔌 **[netNIMA](https://nimaltd.github.io/netnima/)**: a network tester for embedded developers
-- 📚 **[Libraries](https://nimaltd.github.io/libraries/)**: lightweight, non-blocking C libraries for STM32
+- 📟 **[terNIMA](https://nimaltd.com/ternima/)**: a terminal for embedded developers
+- 🧰 **[libNIMA](https://nimaltd.com/libnima/)**: a library into any project, from a window or a command
+- 📡 **[bleNIMA](https://nimaltd.com/blenima/)**: a Bluetooth LE tester for embedded developers
+- 🔌 **[netNIMA](https://nimaltd.com/netnima/)**: a network tester for embedded developers
+- 📚 **[Libraries](https://nimaltd.com/libraries/)**: lightweight, non-blocking C libraries for STM32. `libnima nimaltd/nimaltd` lists them, and installs the ones you pick
 
 If one of them saves you time, a ⭐ on its repo or a [coffee on Ko-fi](https://ko-fi.com/nimaltd) keeps me going.
 

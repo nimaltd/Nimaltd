@@ -1,0 +1,21 @@
+# Read by libNIMA. See https://github.com/nimaltd/libNIMA
+#
+# The list of my libraries that libNIMA installs. From the root of a project,
+# this shows them all and asks which to install:
+#
+#   libnima nimaltd/nimaltd
+#
+# A library joins the list once it has a libnima.yml of its own.
+
+description: The NimaLTD libraries
+requires:
+  libnima: 1.6.0    # the first libNIMA that reads a list
+
+libraries:
+  - nimaltd/osal
+  - nimaltd/seq
+  - nimaltd/rbuf
+  - nimaltd/ee
+  - nimaltd/ee24
+  - nimaltd/spif
+  - nimaltd/littlefs
