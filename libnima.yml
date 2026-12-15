@@ -19,3 +19,7 @@ libraries:
   - nimaltd/ee24
   - nimaltd/spif
   - nimaltd/littlefs
+  - nimaltd/ow
+  - nimaltd/ds18b20
+  - nimaltd/tm1637
+  - nimaltd/pb
