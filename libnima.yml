@@ -13,13 +13,13 @@ requires:
 
 libraries:
   - nimaltd/osal
-  - nimaltd/seq
+  - nimaltd/sequencer
   - nimaltd/rbuf
   - nimaltd/ee
   - nimaltd/ee24
   - nimaltd/spif
   - nimaltd/littlefs
-  - nimaltd/ow
+  - nimaltd/one-wire
   - nimaltd/ds18b20
   - nimaltd/tm1637
-  - nimaltd/pb
+  - nimaltd/push-button
