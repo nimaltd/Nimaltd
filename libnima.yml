@@ -24,3 +24,6 @@ libraries:
   - nimaltd/tm1637
   - nimaltd/push-button
   - nimaltd/ws28xx
+  - nimaltd/dht
+  - nimaltd/max31865
+  - nimaltd/nmea
