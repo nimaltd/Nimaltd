@@ -27,3 +27,4 @@ libraries:
   - nimaltd/dht
   - nimaltd/max31865
   - nimaltd/nmea
+  - nimaltd/hx711
