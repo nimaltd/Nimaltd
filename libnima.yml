@@ -28,3 +28,4 @@ libraries:
   - nimaltd/max31865
   - nimaltd/nmea
   - nimaltd/hx711
+  - nimaltd/ask
