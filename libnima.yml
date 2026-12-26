@@ -39,3 +39,5 @@ libraries:
   - nimaltd/fingerprint-sm25
   - nimaltd/fingerprint-r308
   - nimaltd/ads1110
+  - nimaltd/rc522
+  - nimaltd/pn532
