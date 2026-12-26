@@ -1,20 +1,21 @@
-# 👋 Hi, I'm Nima Askari
+<p align="center">
+<a href="https://nimaltd.com/"><picture><source media="(max-width: 640px)" srcset="assets/hero-small.svg"><img src="assets/hero.svg" width="780" alt="Nima Askari. Tools for embedded engineers, engineered to drop in."></picture></a>
+</p>
 
-I'm an electronics engineer and embedded systems developer. For more than 20 years I've been writing C for STM32 microcontrollers, and most of that time has gone into one goal: making tools and libraries that are actually easy to use. All of them are free and open source.
+<p align="center">
+I'm an electronics engineer. For more than 20 years I've been writing C for microcontrollers,<br>
+and making tools and libraries that are actually easy to use. All of them free and open source.
+</p>
 
-### 🌐 Everything is on [nimaltd.com](https://nimaltd.com/)
+<p align="center">
+<a href="https://nimaltd.com/"><img src="assets/visit.webp" width="341" alt="Visit nimaltd.com"></a>
+</p>
 
-- 📟 **[terNIMA](https://nimaltd.com/ternima/)**: a terminal for embedded developers
-- 🧰 **[libNIMA](https://nimaltd.com/libnima/)**: a library into any project, from a window or a command
-- 📡 **[bleNIMA](https://nimaltd.com/blenima/)**: a Bluetooth LE tester for embedded developers
-- 🔌 **[netNIMA](https://nimaltd.com/netnima/)**: a network tester for embedded developers
-- 📚 **[Libraries](https://nimaltd.com/libraries/)**: lightweight, non-blocking C libraries for STM32. `libnima nimaltd/nimaltd` shows [the list](https://github.com/nimaltd/nimaltd/blob/main/libnima.yml) and installs the ones you pick
+<p align="center">
+<b>Apps</b>&nbsp; <a href="https://nimaltd.com/ternima/">terNIMA</a> &middot; <a href="https://nimaltd.com/libnima/">libNIMA</a> &middot; <a href="https://nimaltd.com/blenima/">bleNIMA</a> &middot; <a href="https://nimaltd.com/netnima/">netNIMA</a> &middot; <a href="https://nimaltd.com/signima/">sigNIMA</a><br>
+<b>Libraries</b>&nbsp; <a href="https://nimaltd.com/libraries/">C for STM32: flash, sensors, displays, keys, Modbus and more</a>
+</p>
 
-If one of them saves you time, a ⭐ on its repo or a [coffee on Ko-fi](https://ko-fi.com/nimaltd) keeps me going.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://www.github.com/NimaLTD)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@NimaLTD)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram)](https://www.instagram.com/github.NimaLTD)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/nimaltd)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:nima.askari@gmail.com)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-orange?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/nimaltd)
+<p align="center">
+<a href="https://www.youtube.com/@NimaLTD">YouTube</a> &middot; <a href="https://linkedin.com/in/nimaltd">LinkedIn</a> &middot; <a href="https://www.instagram.com/github.NimaLTD">Instagram</a> &middot; <a href="https://ko-fi.com/nimaltd">Buy me a coffee</a>
+</p>
