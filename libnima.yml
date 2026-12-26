@@ -38,3 +38,4 @@ libraries:
   - nimaltd/power-meter
   - nimaltd/fingerprint-sm25
   - nimaltd/fingerprint-r308
+  - nimaltd/ads1110
