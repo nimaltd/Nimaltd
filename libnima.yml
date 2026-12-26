@@ -29,3 +29,9 @@ libraries:
   - nimaltd/nmea
   - nimaltd/hx711
   - nimaltd/ask
+  - nimaltd/keypad
+  - nimaltd/lcd-hd44780
+  - nimaltd/modbus-master
+  - nimaltd/mlx90614
+  - nimaltd/ntc
+  - nimaltd/power-meter
