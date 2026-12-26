@@ -32,6 +32,9 @@ libraries:
   - nimaltd/keypad
   - nimaltd/lcd-hd44780
   - nimaltd/modbus-master
+  - nimaltd/modbus-slave
   - nimaltd/mlx90614
   - nimaltd/ntc
   - nimaltd/power-meter
+  - nimaltd/fingerprint-sm25
+  - nimaltd/fingerprint-r308
