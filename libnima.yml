@@ -42,3 +42,4 @@ libraries:
   - nimaltd/rc522
   - nimaltd/pn532
   - nimaltd/atc
+  - nimaltd/cellular
