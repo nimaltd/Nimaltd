@@ -44,3 +44,4 @@ libraries:
   - nimaltd/pn532
   - nimaltd/at-command
   - nimaltd/cellular
+  - nimaltd/lora
