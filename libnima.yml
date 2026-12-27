@@ -25,6 +25,7 @@ libraries:
   - nimaltd/push-button
   - nimaltd/ws28xx
   - nimaltd/dht
+  - nimaltd/sht
   - nimaltd/max31865
   - nimaltd/nmea
   - nimaltd/hx711
