@@ -14,7 +14,7 @@ requires:
 libraries:
   - nimaltd/osal
   - nimaltd/sequencer
-  - nimaltd/rbuf
+  - nimaltd/ring-buffer
   - nimaltd/ee
   - nimaltd/ee24
   - nimaltd/spif
@@ -41,5 +41,5 @@ libraries:
   - nimaltd/ads1110
   - nimaltd/rc522
   - nimaltd/pn532
-  - nimaltd/atc
+  - nimaltd/at-command
   - nimaltd/cellular
