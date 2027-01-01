@@ -24,7 +24,7 @@ libraries:
   - nimaltd/ds18b20
   - nimaltd/tm1637
   - nimaltd/push-button
-  - nimaltd/ws28xx
+  - nimaltd/ws28
   - nimaltd/dht
   - nimaltd/sht
   - nimaltd/max31865
@@ -33,7 +33,7 @@ libraries:
   - nimaltd/ask
   - nimaltd/dtmf
   - nimaltd/keypad
-  - nimaltd/lcd-hd44780
+  - nimaltd/clcd
   - nimaltd/modbus-master
   - nimaltd/modbus-slave
   - nimaltd/mlx90614
