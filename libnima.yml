@@ -19,6 +19,7 @@ libraries:
   - nimaltd/ee24
   - nimaltd/spif
   - nimaltd/littlefs
+  - nimaltd/at45db
   - nimaltd/one-wire
   - nimaltd/ds18b20
   - nimaltd/tm1637
@@ -30,6 +31,7 @@ libraries:
   - nimaltd/nmea
   - nimaltd/hx711
   - nimaltd/ask
+  - nimaltd/dtmf
   - nimaltd/keypad
   - nimaltd/lcd-hd44780
   - nimaltd/modbus-master
