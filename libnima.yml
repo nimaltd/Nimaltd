@@ -45,3 +45,4 @@ libraries:
   - nimaltd/at-command
   - nimaltd/cellular
   - nimaltd/lora
+  - nimaltd/mp3
